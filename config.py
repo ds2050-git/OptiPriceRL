@@ -1,0 +1,66 @@
+AGENT={
+    "alpha":0.1,
+    "gamma":0.95,
+    "epsilon_start":1.0,
+    "epsilon_end":0.05,
+    "epsilon_decay":0.995,
+    "replay_buffer_size":10000,
+    "batch_size":64,
+}
+
+ENV={
+    "max_steps_per_episode":30,
+    "total_episodes":500,
+    "eval_episodes":50,
+}
+
+STATE={
+    "inventory_buckets":5,
+    "demand_buckets":5,
+    "competitor_price_buckets":5,
+    "day_of_week_buckets":7,
+    "price_buckets":10,
+}
+
+COMMODITIES={
+    "electronics":{
+        "name":"Electronics",
+        "base_cost":200,
+        "base_price":300,
+        "price_min":180,
+        "price_max":500,
+        "elasticity":-1.8,
+        "max_inventory":100,
+        "restock_rate":10,
+    },
+    "grocery":{
+        "name":"Grocery",
+        "base_cost":5,
+        "base_price":8,
+        "price_min":4,
+        "price_max":20,
+        "elasticity":-2.5,
+        "max_inventory":500,
+        "restock_rate":50,
+    },
+    "fashion":{
+        "name":"Fashion",
+        "base_cost":30,
+        "base_price":80,
+        "price_min":25,
+        "price_max":200,
+        "elasticity":-1.2,
+        "max_inventory":200,
+        "restock_rate":20,
+    },
+    "furniture":{
+        "name":"Furniture",
+        "base_cost":150,
+        "base_price":400,
+        "price_min":120,
+        "price_max":900,
+        "elasticity":-0.9,
+        "max_inventory":50,
+        "restock_rate":5,
+    },
+}
